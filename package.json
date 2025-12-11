@@ -1,0 +1,25 @@
+{
+  "name": "@tb.p/qbunseed",
+  "version": "3.1.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "publish": "npm publish --access public",
+    "patch": "git add . && git commit -m patch-update && git push && npm version patch && npm publish --access public",
+    "minor": "git add . && git commit -m minor-update && git push && npm version patch && npm publish --access public",
+    "major": "git add . && git commit -m major-update && git push && npm version patch && npm publish --access public"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@ctrl/qbittorrent": "^9.2.0",
+    "dotenv": "^16.4.7",
+    "minimist": "^1.2.8",
+    "qbittorrent-api-v2": "^1.2.2"
+  },
+  "bin": {
+    "qbunseed": "index.js"
+  }
+}
